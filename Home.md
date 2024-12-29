@@ -1,0 +1,1 @@
+This Wiki was created to archive information and all the progress made in researching the textures/sound libraries used by Team Silent in the creation of Silent Hill 2.
