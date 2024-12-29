@@ -1,6 +1,7 @@
 ## The “ap.map” files contain textures for all the apartments and corridors of the buildings in the game (Wood Side Apartments/Blue Creek Apartments).
-![Ap1](wiki_imgs/ap1.png)
-![Ap2](wiki_imgs/ap2.jpg)
+
+<img src="wiki_imgs/ap1.png" width="390" height="247" style="display: inline-block; margin-right: 10px;">
+<img src="wiki_imgs/ap2.jpg" width="390" height="247" style="display: inline-block;">
 
 <details>
 <summary>ap.map</summary>
